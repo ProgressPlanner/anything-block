@@ -36,15 +36,15 @@ function wplemon_anything_block_init() {
 		array(
 			'attributes'      => array(
 				'htmlData'       => array(
-					'type'    => 'text',
+					'type'    => 'string',
 					'default' => '',
 				),
 				'dataSourceName' => array( // Backwards-compatibility.
-					'type'    => 'text',
+					'type'    => 'string',
 					'default' => '',
 				),
 				'dataSource'     => array( // Backwards-compatibility.
-					'type'    => 'text',
+					'type'    => 'string',
 					'default' => 'anything',
 				),
 			),
