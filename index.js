@@ -28,7 +28,7 @@ registerBlockType(
 		],
 		attributes: {
 			htmlData: {
-				type: 'text',
+				type: 'string',
 			},
 			dataSourceName: { type: 'string' }, // Backwards-compatibility.
 			dataSource: { type: 'string' }, // Backwards-compatibility.
