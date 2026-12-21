@@ -7,6 +7,8 @@
  * Version:     1.0.3
  * Description: Print any kind of data, any way you want it.
  * Text Domain: anything-block
+ * License:     MIT
+ * License URI: https://opensource.org/licenses/MIT
  *
  * @package   anything-block
  * @category  Core
@@ -15,6 +17,10 @@
  * @license   https://opensource.org/licenses/MIT
  * @since     1.0.0
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 /**
  * Register the block.
